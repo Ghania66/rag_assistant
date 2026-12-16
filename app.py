@@ -310,7 +310,7 @@ def generate_answer(question, context, chat_history, api_key):
 
     # Call Groq API
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-120b",
         messages=messages,
         temperature=0.1,
         max_tokens=1024
